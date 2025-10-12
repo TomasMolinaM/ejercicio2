@@ -1,4 +1,4 @@
-# Autor: Kevin Brayan Chinuri Jancko
+# Autor: JUAN DANIEL CABEROS CARBAJAL
 
 def multiplicacion(a, b):
     if b != 0:
